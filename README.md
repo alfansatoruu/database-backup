@@ -6,8 +6,6 @@ Aplikasi web untuk mengelola backup database. Dibuat dengan React dan Vite, resp
 
 <img src="src/assets/video/demo.gif" alt="Demo Arsip" width="100%" />
 
-Video tidak tampil? [Klik di sini untuk menontonnya](src/assets/video/demo.gif).
-
 ## Fitur
 
 - **Ringkasan**: backup terakhir, tingkat keberhasilan, total penyimpanan, dan grafik 14 hari terakhir.
