@@ -4,7 +4,7 @@ Aplikasi web untuk mengelola backup database. Dibuat dengan React dan Vite, resp
 
 ## Video Demo
 
-<video src="src/assets/video/demo.gif" controls muted width="100%"></video>
+<img src="src/assets/video/demo.gif" alt="Demo Arsip" width="100%" />
 
 Video tidak tampil? [Klik di sini untuk menontonnya](src/assets/video/demo.gif).
 
